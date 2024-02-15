@@ -43,3 +43,59 @@ cardcolor();
 
 
 ```
+
+## Dag 3: 15-2-2024
+**Belangrijke punten die ik vandaag gedaan heb**
+* Ik ben bezig geweest om mijn website toegankelijk te maken, je kan nu elke kaart bereiken met de tab toets, en enter.
+```css
+:hover, :focus-visible ,:focus-within{
+      background-color: var(--primary);
+      width: 100%;
+      height: 200px;
+      display: flex;
+      flex-direction: row;
+      justify-content: center;
+      align-items: center;
+      border-radius: var(--radius-medium);
+      transition: ease-in 0.2s;
+    }
+
+```
+* Ik ben bezig geweest met onderzoek naar het filteren van json date in een aparte js file.
+* Hier heb ik een template functie voor gemaakt, de if else functie werkt en loopt goed. Alleen moet de juiste content nog gekozen worden.
+
+```js
+
+function filter() {
+    const selector = document.querySelector('.filter');
+
+    selector.addEventListener('change', function() {
+        let selectedValue = this.value;
+        if (selectedValue === 'none') {
+
+            console.log('no filter')
+
+        } else{
+
+            if (selectedValue === 'name') {
+                console.log('this is a name')
+            } 
+            
+                else {
+                    if (selectedValue === 'surname') {
+                        console.log('this is a surename')
+                    } else{
+                        
+                        console.log('no filter')
+                    }
+                    
+            }
+        }
+        
+    });
+}
+
+filter();
+
+
+```
