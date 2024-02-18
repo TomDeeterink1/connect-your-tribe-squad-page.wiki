@@ -99,3 +99,49 @@ filter();
 
 
 ```
+## Dag 4: 18-2-2024
+**Belangrijke punten die ik vandaag gedaan heb**
+* Ik heb de volledige pagina omgebouwd naar het nieuwe systeem.
+* Hiervoor heb ik de kaarten her-ontworpen en css media queries toegepast voor de responsive code.
+* Ook heb ik een filter gemaakt die mees crollt met de pagina, en op responsive een andere positie op zich neemt.
+
+```css
+section{
+  scroll-behavior: smooth;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: var(--large) var(--medium);
+  & .filters{
+    background-color: var(--main);
+    width: min-content;
+    box-shadow: 0.8px 1.7px 3.7px hsl(0deg 0% 0% / 0.24);
+    padding: var(--medium);
+    position: fixed;
+    height: 200px;
+    border-radius: var(--small);
+    & select{
+      padding: var(--small) var(--medium);
+      text-indent: 0px;
+      background-color: var(--main);
+      border-radius: var(--button);
+      border: 2px solid var(--primary-low);
+      color: var(--primary-low);
+      width: 200px;
+      font-size: 18px;
+      font-weight: 600;
+      transition: ease-in 0.1s;
+      &:hover{
+        cursor: pointer;
+        background-color: var(--primary-low);
+        color: var(--main);
+        border-radius: var(--button);
+        transition: ease-in 0.2s;
+      }
+
+  }
+  
+  }
+}
+
+```
+_de nieuwe filter in css_
