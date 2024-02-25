@@ -145,3 +145,18 @@ section{
 
 ```
 _de nieuwe filter in css_
+
+## Dag 5: 25-2-2024
+Na een week vakantie ben ik weer verder gegaan met de pagina, vandaag heb ik vooral de focus gelegd op het designen van een interactie op `:hover`, dit heb ik gedaan met:
+```css
+transform: rotate3d(1, 5, 1, 15deg) scale(102%);
+```
+
+Ook heb ik iets gedaan waarvan ik niet wist dat het kon: een dubbele box-shadow, voor een leuk effect op de kaart en image. Dit ziet er dan als volgt uit in de code:
+```css
+box-shadow: inset  0.8px 1.7px 3.7px hsla(0, 0%, 0%, 0.44), 0.8px 1.7px 3.7px hsl(0deg 0% 0% / 0.24);
+```
+
+_In de pagina zie je dan op `:hover` dat er een "outer" box shadow is, en ook een "inner" box shadow_
+
+<img width="244" alt="Schermafbeelding 2024-02-25 om 14 54 38" src="https://github.com/TomDeeterink1/connect-your-tribe-squad-page/assets/144009665/82fdc2a0-ef21-4684-930d-2ddd4f6729da">
