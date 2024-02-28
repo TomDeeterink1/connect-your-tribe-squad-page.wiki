@@ -160,3 +160,14 @@ box-shadow: inset  0.8px 1.7px 3.7px hsla(0, 0%, 0%, 0.44), 0.8px 1.7px 3.7px hs
 _In de pagina zie je dan op `:hover` dat er een "outer" box shadow is, en ook een "inner" box shadow_
 
 <img width="244" alt="Schermafbeelding 2024-02-25 om 14 54 38" src="https://github.com/TomDeeterink1/connect-your-tribe-squad-page/assets/144009665/82fdc2a0-ef21-4684-930d-2ddd4f6729da">
+
+## Dag 6: 28-2-2024
+
+Ik heb vandaag de server werkend gemaakt (voor het versturen van berichten) hier had ik de volgende code voor nodig:
+```js
+app.use(express.json());
+app.use(express.urlencoded({ extended: true }));
+
+```
+
+Ook heb ik verder gewerkt aan de pagina, en deze wat meer gefinetuned.
