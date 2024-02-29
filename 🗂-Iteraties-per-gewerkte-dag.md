@@ -171,3 +171,18 @@ app.use(express.urlencoded({ extended: true }));
 ```
 
 Ook heb ik verder gewerkt aan de pagina, en deze wat meer gefinetuned.
+
+## Dag 7: 29-2-2024
+
+1. Ik heb vandaag verder gewerkt aan de detail pagina.
+2. Ook heb ik vandaag verder gewerkt aan de wiki.
+3. Ik heb vandaag verder aandacht besteed aan responsive.
+4. Ook heb ik een aantal WCAG testen gedaan.
+
+_Screenshot huidige detail pagina:_
+
+
+***
+
+
+<img width="744" alt="Schermafbeelding 2024-02-29 om 16 49 00" src="https://github.com/TomDeeterink1/connect-your-tribe-squad-page/assets/144009665/958d6f71-f8ef-4c15-8291-240915a75885">
